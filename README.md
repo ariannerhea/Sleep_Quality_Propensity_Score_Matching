@@ -90,10 +90,10 @@ The data was generated with known effects (generator defaults, seed 42), so the 
 
 | Program | True RD | Estimated RD | True ESS effect | Estimated ESS effect | Built-in effect modifier | Detected? |
 |---|---:|---:|---:|---:|---|---|
-| Diet | −9.4 pp | −8.0 pp | −1.04 | −1.00 | PIR < 1.3 (×1.5) | ✅ Yes |
-| Activity | −11.7 pp | −12.7 pp | −1.39 | −1.47 | Age ≥ 65 (×0.5) | ❌ No |
-| Alcohol | −11.2 pp | −12.1 pp | −1.30 | −1.28 | Male sex (×1.5) | ❌ No |
-| Weight loss | −24.3 pp | −20.9 pp | −2.63 | −2.29 | BMI ≥ 30 (×1.6) | ✅ Yes |
+| Diet | −9.4 pp | −8.0 pp | −1.04 | −1.00 | PIR < 1.3 (×1.5) | Yes |
+| Activity | −11.7 pp | −12.7 pp | −1.39 | −1.47 | Age ≥ 65 (×0.5) | No |
+| Alcohol | −11.2 pp | −12.1 pp | −1.30 | −1.28 | Male sex (×1.5) | No |
+| Weight loss | −24.3 pp | −20.9 pp | −2.63 | −2.29 | BMI ≥ 30 (×1.6) | Yes |
 
 - Diet, activity and alcohol estimates fall within their confidence intervals of the true values. PSM removed most of the confounding bias in the diet estimate.
 - Weight loss is **underestimated by about 0.3 ESS points**. The true value (−2.63) falls just outside the 95% CI. This is likely because true benefit is concentrated in high-BMI patients, who are hardest to match well.
