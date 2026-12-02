@@ -1,0 +1,55 @@
+{
+  "n": 5000,
+  "seed": 42,
+  "unmeasured_confounding_strength": 0.0,
+  "missing_rate": 0.0,
+  "base_effects": {
+    "diet_program": -1.0,
+    "activity_program": -1.5,
+    "alcohol_program": -1.0,
+    "weight_loss_program": -2.0
+  },
+  "effect_modifiers": {
+    "weight_loss_program": {
+      "subgroup": "bmi >= 30",
+      "multiplier": 1.6
+    },
+    "activity_program": {
+      "subgroup": "age >= 65",
+      "multiplier": 0.5
+    },
+    "alcohol_program": {
+      "subgroup": "sex == 'M'",
+      "multiplier": 1.5
+    },
+    "diet_program": {
+      "subgroup": "pir < 1.3",
+      "multiplier": 1.5
+    }
+  },
+  "n_treated_any": 1922,
+  "true_ATT_any_intervention": -1.8938605619146722,
+  "naive_diff_any_intervention": -1.7138576680263888,
+  "per_intervention": {
+    "diet_program": {
+      "n_treated": 584,
+      "true_ATT": -1.0445205479452055,
+      "naive_diff": -1.4849240619416326
+    },
+    "activity_program": {
+      "n_treated": 718,
+      "true_ATT": -1.392757660167131,
+      "naive_diff": -1.6079234315050766
+    },
+    "alcohol_program": {
+      "n_treated": 703,
+      "true_ATT": -1.3015647226173541,
+      "naive_diff": -1.0695334433928068
+    },
+    "weight_loss_program": {
+      "n_treated": 411,
+      "true_ATT": -2.627737226277372,
+      "naive_diff": -2.3957474739923406
+    }
+  }
+}
