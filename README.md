@@ -1,8 +1,3 @@
-# Sleep_Quality_Propensity_Score_Matching
-An example propensity score matching exercise using outcomes from the NHANES_Sleep_Quality exercise to guide patient interventions. Data is generated/not real.
-
-
-
 # Sleep Quality Propensity Score Matching
 
 An example propensity score matching (PSM) exercise that uses outcomes from the NHANES_Sleep_Quality exercise to guide patient interventions.
@@ -107,6 +102,10 @@ The data was generated with known effects (generator defaults, seed 42), so the 
   psm_sleep_programs.py           # PSM analysis pipeline
 02-source-data/
   sleep_clinic_psm.csv            # analysis dataset (n = 5,000)
+  sleep_clinic_psm_truth.csv      # ground truth per patient: untreated counterfactual ESS,
+                                  #   individual treatment effects, hidden confounder
+  sleep_clinic_psm_truth.json     # ground truth summary: true ATTs, naive differences,
+                                  #   built-in effects and effect modifiers
 03-data-outputs/
   summary.txt                     # full text summary of results
   effects.csv                     # all effect estimates (RD, OR, MD) by method
