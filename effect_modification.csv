@@ -1,0 +1,121 @@
+treatment,outcome,modifier,label,scale,interaction,se,p_value,p_holm
+diet_program,excessive_sleepiness_followup,age,Age,per 1 SD,-0.013997202152721955,0.021011036899856617,0.505293938143512,1.0
+diet_program,excessive_sleepiness_followup,male,Male sex,yes vs no,-0.01789424099995934,0.04257773855718088,0.6742865964144037,1.0
+diet_program,excessive_sleepiness_followup,bmi,BMI,per 1 SD,-0.01819214398284926,0.02017795147661137,0.36727721463340024,1.0
+diet_program,excessive_sleepiness_followup,pir,Income-poverty ratio,per 1 SD,0.03485875822735335,0.019635660713764817,0.07585198143677256,0.9806029915910404
+diet_program,excessive_sleepiness_followup,hei,Diet quality (HEI),per 1 SD,0.043059458984209605,0.019552634791198474,0.027648849048938183,0.38708388668513455
+diet_program,excessive_sleepiness_followup,log_mvpa,Activity (log MVPA),per 1 SD,-0.009410650593867803,0.021830472657410015,0.6664111868662677,1.0
+diet_program,excessive_sleepiness_followup,log_drinks,Alcohol (log drinks/wk),per 1 SD,0.027534245122516694,0.021902816853758677,0.20871388877557584,1.0
+diet_program,excessive_sleepiness_followup,nondrinker,Non-drinker,yes vs no,-0.03901331110998325,0.04450704852891161,0.3807230773407363,1.0
+diet_program,excessive_sleepiness_followup,ess_baseline,Baseline ESS,per 1 SD,-0.03362469881342969,0.01891328697104467,0.07543099935315695,0.9806029915910404
+diet_program,excessive_sleepiness_followup,activity_program,Activity program,yes vs no,0.03823133669078739,0.056834952028063566,0.5011553595293456,1.0
+diet_program,excessive_sleepiness_followup,alcohol_program,Alcohol program,yes vs no,0.054403139931635876,0.05749499549559162,0.34403438901928796,1.0
+diet_program,excessive_sleepiness_followup,weight_loss_program,Weight-loss program,yes vs no,0.06291859237919009,0.047900546224759505,0.1890059098395026,1.0
+diet_program,excessive_sleepiness_followup,age_65plus,Age >= 65,yes vs no,-0.0684811613092258,0.05344354162867051,0.20006235435124187,1.0
+diet_program,excessive_sleepiness_followup,obese_bmi30,BMI >= 30,yes vs no,-0.013977850086863579,0.04370280282715376,0.7490905665562331,1.0
+diet_program,excessive_sleepiness_followup,low_income_pir1.3,PIR < 1.3,yes vs no,-0.17698200933342034,0.06009358585462082,0.003228435327120412,0.04842652990680618
+diet_program,ess_change,age,Age,per 1 SD,-0.10298024533306932,0.14981626916300766,0.49184523931434054,1.0
+diet_program,ess_change,male,Male sex,yes vs no,0.03538051537135227,0.3048522396224717,0.9076066421699331,1.0
+diet_program,ess_change,bmi,BMI,per 1 SD,-0.02028341175308727,0.13818664232308045,0.8833035213826628,1.0
+diet_program,ess_change,pir,Income-poverty ratio,per 1 SD,0.14879432722231686,0.1390866073318797,0.284711042695473,1.0
+diet_program,ess_change,hei,Diet quality (HEI),per 1 SD,0.036509063829729044,0.13914658395136364,0.7930296918568732,1.0
+diet_program,ess_change,log_mvpa,Activity (log MVPA),per 1 SD,-0.20951260576344438,0.15840077660158136,0.18594377786068395,1.0
+diet_program,ess_change,log_drinks,Alcohol (log drinks/wk),per 1 SD,0.0005047926842452555,0.14771103188232074,0.9972732875800843,1.0
+diet_program,ess_change,nondrinker,Non-drinker,yes vs no,-0.08963218596592404,0.31068537692062337,0.7729653737761221,1.0
+diet_program,ess_change,ess_baseline,Baseline ESS,per 1 SD,-0.006589679342729525,0.14243801375885137,0.9631002404741572,1.0
+diet_program,ess_change,activity_program,Activity program,yes vs no,0.7909757724969513,0.38667281007456333,0.040796283324050865,0.5711479665367121
+diet_program,ess_change,alcohol_program,Alcohol program,yes vs no,0.3752565604124277,0.4183891503975406,0.3697680309007415,1.0
+diet_program,ess_change,weight_loss_program,Weight-loss program,yes vs no,0.23605249368697262,0.39259913517940315,0.547669646786622,1.0
+diet_program,ess_change,age_65plus,Age >= 65,yes vs no,0.027202805686323005,0.3843520576028607,0.9435762309807593,1.0
+diet_program,ess_change,obese_bmi30,BMI >= 30,yes vs no,-0.15343866088479136,0.29271478581350746,0.6001452139488579,1.0
+diet_program,ess_change,low_income_pir1.3,PIR < 1.3,yes vs no,-1.3374466807235692,0.3626873023049073,0.00022637672467951228,0.0033956508701926845
+activity_program,excessive_sleepiness_followup,age,Age,per 1 SD,-0.0012152784353723356,0.019187175998699933,0.9494973119683775,1.0
+activity_program,excessive_sleepiness_followup,male,Male sex,yes vs no,-0.038538054043835784,0.0374402356808239,0.3033284416161396,1.0
+activity_program,excessive_sleepiness_followup,bmi,BMI,per 1 SD,-0.02147922818141562,0.018660161792755342,0.24970176893414475,1.0
+activity_program,excessive_sleepiness_followup,pir,Income-poverty ratio,per 1 SD,0.02202065549272672,0.018332515667148983,0.22968129430185846,1.0
+activity_program,excessive_sleepiness_followup,hei,Diet quality (HEI),per 1 SD,0.03638535224315659,0.01936061611363234,0.06019687129006528,0.842756198060914
+activity_program,excessive_sleepiness_followup,log_mvpa,Activity (log MVPA),per 1 SD,-0.004423723725412786,0.01958727016687078,0.8213205190860822,1.0
+activity_program,excessive_sleepiness_followup,log_drinks,Alcohol (log drinks/wk),per 1 SD,-0.0012585067051866326,0.01878007889672983,0.9465714693453087,1.0
+activity_program,excessive_sleepiness_followup,nondrinker,Non-drinker,yes vs no,-0.004334806075218169,0.04022877528143326,0.914190939049282,1.0
+activity_program,excessive_sleepiness_followup,ess_baseline,Baseline ESS,per 1 SD,-0.05650340551465435,0.016498148581074946,0.0006151771854813631,0.009227657782220447
+activity_program,excessive_sleepiness_followup,diet_program,Diet program,yes vs no,0.08469282915670963,0.04898354846421183,0.08380809445528611,1.0
+activity_program,excessive_sleepiness_followup,alcohol_program,Alcohol program,yes vs no,-0.06433204216610404,0.04893165814966617,0.18859981358037115,1.0
+activity_program,excessive_sleepiness_followup,weight_loss_program,Weight-loss program,yes vs no,0.045954060404828384,0.048610424186334975,0.34447816295611033,1.0
+activity_program,excessive_sleepiness_followup,age_65plus,Age >= 65,yes vs no,0.06043038496836641,0.05726283786077092,0.2912808580680898,1.0
+activity_program,excessive_sleepiness_followup,obese_bmi30,BMI >= 30,yes vs no,-0.04269020666621737,0.040205865866556424,0.2883308007519506,1.0
+activity_program,excessive_sleepiness_followup,low_income_pir1.3,PIR < 1.3,yes vs no,-0.04122896991112525,0.05487504282295847,0.45245732442140507,1.0
+activity_program,ess_change,age,Age,per 1 SD,0.04172796972507298,0.13818846832934065,0.7626793571387565,1.0
+activity_program,ess_change,male,Male sex,yes vs no,-0.16232813473399932,0.27128896849867223,0.5496005671459542,1.0
+activity_program,ess_change,bmi,BMI,per 1 SD,-0.07225430686705064,0.1346762610610729,0.5916105076410805,1.0
+activity_program,ess_change,pir,Income-poverty ratio,per 1 SD,0.017933531292436446,0.13347852019567716,0.893121717337747,1.0
+activity_program,ess_change,hei,Diet quality (HEI),per 1 SD,0.11957781563716506,0.14599944977151372,0.4127697419397298,1.0
+activity_program,ess_change,log_mvpa,Activity (log MVPA),per 1 SD,-0.04448865619765584,0.13689310115523126,0.7451899268919626,1.0
+activity_program,ess_change,log_drinks,Alcohol (log drinks/wk),per 1 SD,0.009512245668630348,0.12497002614121218,0.9393266380124304,1.0
+activity_program,ess_change,nondrinker,Non-drinker,yes vs no,-0.041895312557875625,0.27959391630624747,0.880888140774549,1.0
+activity_program,ess_change,ess_baseline,Baseline ESS,per 1 SD,0.07995187829942542,0.14084192849609092,0.5702583871316913,1.0
+activity_program,ess_change,diet_program,Diet program,yes vs no,0.9993842998936431,0.35658345159685934,0.005068213365812097,0.07602320048718146
+activity_program,ess_change,alcohol_program,Alcohol program,yes vs no,-0.39801241933358283,0.34258298919463054,0.2453173041057437,1.0
+activity_program,ess_change,weight_loss_program,Weight-loss program,yes vs no,-0.15400277365370502,0.39791157489812895,0.6987357533232441,1.0
+activity_program,ess_change,age_65plus,Age >= 65,yes vs no,0.5730581016216534,0.41675519931500593,0.16911678842605637,1.0
+activity_program,ess_change,obese_bmi30,BMI >= 30,yes vs no,-0.40760991141632175,0.276373629043412,0.1402526178219027,1.0
+activity_program,ess_change,low_income_pir1.3,PIR < 1.3,yes vs no,-0.06500851210280192,0.35851830718536754,0.8561120899331023,1.0
+alcohol_program,excessive_sleepiness_followup,age,Age,per 1 SD,0.008541586843169663,0.019630643732464956,0.6634789821519443,1.0
+alcohol_program,excessive_sleepiness_followup,male,Male sex,yes vs no,-0.08205925015241032,0.041920594914151975,0.05028959267394574,0.7040542974352404
+alcohol_program,excessive_sleepiness_followup,bmi,BMI,per 1 SD,0.0013705632203742796,0.019703613867043536,0.9445446895627041,1.0
+alcohol_program,excessive_sleepiness_followup,pir,Income-poverty ratio,per 1 SD,0.03152691442035733,0.01984411937401913,0.1121217424904435,1.0
+alcohol_program,excessive_sleepiness_followup,hei,Diet quality (HEI),per 1 SD,0.008231617423196023,0.019355931190161796,0.6706353201936095,1.0
+alcohol_program,excessive_sleepiness_followup,log_mvpa,Activity (log MVPA),per 1 SD,0.012890729209218113,0.01862451576432121,0.4888508681865378,1.0
+alcohol_program,excessive_sleepiness_followup,log_drinks,Alcohol (log drinks/wk),per 1 SD,-0.038921784026832155,0.02052283472107097,0.05789249250066973,0.7040542974352404
+alcohol_program,excessive_sleepiness_followup,nondrinker,Non-drinker,yes vs no,0.07759430363665676,0.043279909395038195,0.07299721482276916,0.8029693630504608
+alcohol_program,excessive_sleepiness_followup,ess_baseline,Baseline ESS,per 1 SD,-0.04544904853280907,0.016372518903375752,0.0055043208829631375,0.08256481324444706
+alcohol_program,excessive_sleepiness_followup,diet_program,Diet program,yes vs no,-0.029319943538377413,0.06475055431653177,0.6506828369575584,1.0
+alcohol_program,excessive_sleepiness_followup,activity_program,Activity program,yes vs no,0.0008407283231069429,0.04791201218917635,0.9859999675378502,1.0
+alcohol_program,excessive_sleepiness_followup,weight_loss_program,Weight-loss program,yes vs no,0.0482391830089387,0.07308193707203539,0.5092090077388218,1.0
+alcohol_program,excessive_sleepiness_followup,age_65plus,Age >= 65,yes vs no,0.024045800203084645,0.054186110185711366,0.6572138163630077,1.0
+alcohol_program,excessive_sleepiness_followup,obese_bmi30,BMI >= 30,yes vs no,0.06522129642211238,0.04197652132616227,0.12024249004192991,1.0
+alcohol_program,excessive_sleepiness_followup,low_income_pir1.3,PIR < 1.3,yes vs no,-0.0926151690134035,0.047628642959036335,0.051831966113513726,0.7040542974352404
+alcohol_program,ess_change,age,Age,per 1 SD,0.1848346850446802,0.12968073677968855,0.1540688716137352,1.0
+alcohol_program,ess_change,male,Male sex,yes vs no,-0.47908334257235213,0.29848577905252166,0.10848372832594924,1.0
+alcohol_program,ess_change,bmi,BMI,per 1 SD,0.051526991110404985,0.13768611607998488,0.7082293381443926,1.0
+alcohol_program,ess_change,pir,Income-poverty ratio,per 1 SD,0.07558450639555009,0.14045775286604553,0.5904874210676406,1.0
+alcohol_program,ess_change,hei,Diet quality (HEI),per 1 SD,0.09005961839352628,0.12823435056221696,0.48248901067231276,1.0
+alcohol_program,ess_change,log_mvpa,Activity (log MVPA),per 1 SD,-0.039556153960542406,0.12833550180487438,0.7579114631431758,1.0
+alcohol_program,ess_change,log_drinks,Alcohol (log drinks/wk),per 1 SD,-0.2862180155117156,0.13582197176125455,0.0350913445644891,0.4912788239028474
+alcohol_program,ess_change,nondrinker,Non-drinker,yes vs no,0.6786867978933417,0.28702217390245544,0.018050544361457456,0.2707581654218618
+alcohol_program,ess_change,ess_baseline,Baseline ESS,per 1 SD,-0.07005150033805624,0.13688365880980746,0.6088194018892674,1.0
+alcohol_program,ess_change,diet_program,Diet program,yes vs no,0.09682045653827712,0.4609214165290636,0.8336220232041572,1.0
+alcohol_program,ess_change,activity_program,Activity program,yes vs no,-0.27285074067315546,0.3526391139105661,0.4390849753093188,1.0
+alcohol_program,ess_change,weight_loss_program,Weight-loss program,yes vs no,-0.1428084327341049,0.5464142364763466,0.7938182763285371,1.0
+alcohol_program,ess_change,age_65plus,Age >= 65,yes vs no,0.04582027205842654,0.36938737649045494,0.9012804706951832,1.0
+alcohol_program,ess_change,obese_bmi30,BMI >= 30,yes vs no,0.19490815806569772,0.27967712446503873,0.48586275949903035,1.0
+alcohol_program,ess_change,low_income_pir1.3,PIR < 1.3,yes vs no,-0.5736072729162899,0.3236222175515334,0.07631831299031677,0.992138068874118
+weight_loss_program,excessive_sleepiness_followup,age,Age,per 1 SD,-0.022327618247961055,0.023134550028477283,0.33448468189981195,1.0
+weight_loss_program,excessive_sleepiness_followup,male,Male sex,yes vs no,-0.021114067580335294,0.052936309562654604,0.6899978792107442,1.0
+weight_loss_program,excessive_sleepiness_followup,bmi,BMI,per 1 SD,-0.07449092411802169,0.025092758215669603,0.002991379388005906,0.03888793204407678
+weight_loss_program,excessive_sleepiness_followup,pir,Income-poverty ratio,per 1 SD,0.03687336756735707,0.02429215551030003,0.12903644728518368,1.0
+weight_loss_program,excessive_sleepiness_followup,hei,Diet quality (HEI),per 1 SD,-0.003261844615511402,0.02386833316516337,0.8912996076317041,1.0
+weight_loss_program,excessive_sleepiness_followup,log_mvpa,Activity (log MVPA),per 1 SD,0.02351410971374297,0.025294632525072892,0.35257373652205615,1.0
+weight_loss_program,excessive_sleepiness_followup,log_drinks,Alcohol (log drinks/wk),per 1 SD,0.004406786607768267,0.02638538937640079,0.8673573278916873,1.0
+weight_loss_program,excessive_sleepiness_followup,nondrinker,Non-drinker,yes vs no,0.04741495915124089,0.053998214195827066,0.37989822324185596,1.0
+weight_loss_program,excessive_sleepiness_followup,ess_baseline,Baseline ESS,per 1 SD,-0.14392229249332736,0.02179160318243176,3.989045432101173e-11,5.98356814815176e-10
+weight_loss_program,excessive_sleepiness_followup,diet_program,Diet program,yes vs no,0.0043763747209591836,0.053663534302581514,0.9350028810803401,1.0
+weight_loss_program,excessive_sleepiness_followup,activity_program,Activity program,yes vs no,0.04586895689180327,0.05448054964245398,0.3998256188680134,1.0
+weight_loss_program,excessive_sleepiness_followup,alcohol_program,Alcohol program,yes vs no,0.12107666625725046,0.0716755910563606,0.0911750744704773,1.0
+weight_loss_program,excessive_sleepiness_followup,age_65plus,Age >= 65,yes vs no,-0.07194247020478964,0.06077436409346121,0.23650671890284936,1.0
+weight_loss_program,excessive_sleepiness_followup,obese_bmi30,BMI >= 30,yes vs no,-0.18238507426719947,0.050446830677469356,0.00029989333948721316,0.004198506752820984
+weight_loss_program,excessive_sleepiness_followup,low_income_pir1.3,PIR < 1.3,yes vs no,-0.08384586222326797,0.0631353710967258,0.18416717431653962,1.0
+weight_loss_program,ess_change,age,Age,per 1 SD,-0.1782033037804815,0.177312900747197,0.314886425828355,1.0
+weight_loss_program,ess_change,male,Male sex,yes vs no,-0.4710698119655423,0.36220146712928264,0.1934043104225981,1.0
+weight_loss_program,ess_change,bmi,BMI,per 1 SD,-0.6039699005904593,0.17133102117030302,0.00042322113203344087,0.0059250958484681725
+weight_loss_program,ess_change,pir,Income-poverty ratio,per 1 SD,0.25733083335875323,0.17445972075038846,0.1402083129284024,1.0
+weight_loss_program,ess_change,hei,Diet quality (HEI),per 1 SD,0.01807465966794055,0.17267265221635994,0.9166330116711477,1.0
+weight_loss_program,ess_change,log_mvpa,Activity (log MVPA),per 1 SD,0.4229544731512286,0.17776326093191228,0.01734493166774409,0.20813918001292908
+weight_loss_program,ess_change,log_drinks,Alcohol (log drinks/wk),per 1 SD,0.17423316600781194,0.18351383152307435,0.3424029863013194,1.0
+weight_loss_program,ess_change,nondrinker,Non-drinker,yes vs no,0.038958811777876745,0.3964597051929303,0.9217204699208302,1.0
+weight_loss_program,ess_change,ess_baseline,Baseline ESS,per 1 SD,-0.5364459144331083,0.17502923797763692,0.0021774776700497853,0.028307209710647208
+weight_loss_program,ess_change,diet_program,Diet program,yes vs no,-0.30826670014749535,0.3910776144025115,0.4305508308768211,1.0
+weight_loss_program,ess_change,activity_program,Activity program,yes vs no,-0.15842326322893774,0.38523866718013844,0.6809009116820821,1.0
+weight_loss_program,ess_change,alcohol_program,Alcohol program,yes vs no,0.11322394325506568,0.5267984011641434,0.8298231337422339,1.0
+weight_loss_program,ess_change,age_65plus,Age >= 65,yes vs no,-0.6046544367089053,0.4112314884172177,0.14146684241087465,1.0
+weight_loss_program,ess_change,obese_bmi30,BMI >= 30,yes vs no,-1.7383219522723046,0.342421934463434,3.8435039386226167e-07,5.765255907933925e-06
+weight_loss_program,ess_change,low_income_pir1.3,PIR < 1.3,yes vs no,-0.5623325853823008,0.403637150984824,0.16357032496496005,1.0
